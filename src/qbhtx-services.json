@@ -1,0 +1,264 @@
+{
+    "business_name": "Queen Beauty HTX",
+    "services": [
+        {
+            "category": "Waxing Services",
+            "items": [
+                {
+                    "name": "Underarm",
+                    "description": "Includes underarm, does not include upper arm",
+                    "price": 25.00,
+                    "duration_minutes": 10
+                },
+                {
+                    "name": "Full Arm",
+                    "description": "Entire length of the arm including hands and fingers. Does not include underarms or shoulders",
+                    "price": 65.00,
+                    "duration_minutes": 30
+                },
+                {
+                    "name": "Full Legs",
+                    "description": "Upper and lower legs including knees, feet and toes. Does not include bikini line",
+                    "price": 75.00,
+                    "duration_minutes": 40
+                },
+                {
+                    "name": "Lower Leg",
+                    "description": "Includes lower legs, knees, feet and toes",
+                    "price": 42.00,
+                    "duration_minutes": 30
+                },
+                {
+                    "name": "Upper Leg",
+                    "description": "Includes upper legs, inner thighs and knees. Does not include bikini line",
+                    "price": 50.00,
+                    "duration_minutes": 40
+                },
+                {
+                    "name": "Lip",
+                    "description": "Includes upper and lower lip",
+                    "price": 12.00,
+                    "duration_minutes": 5
+                },
+                {
+                    "name": "Chin",
+                    "description": "Includes chin only, does not include neck or cheek",
+                    "price": 15.00,
+                    "duration_minutes": 10
+                },
+                {
+                    "name": "Sideburns",
+                    "description": "Does not include cheeks or neck",
+                    "price": 15.00,
+                    "duration_minutes": 10
+                },
+                {
+                    "name": "Nose",
+                    "description": "Includes nostrils",
+                    "price": 10.00,
+                    "duration_minutes": 10
+                },
+                {
+                    "name": "Full Face",
+                    "description": "Includes eyebrows, nose, sideburns, cheeks, lips, and chin",
+                    "price": 55.00,
+                    "duration_minutes": 30
+                },
+                {
+                    "name": "Bikini Wax",
+                    "description": "As much or as little as you want off the front. Does not include butt strip",
+                    "price": 55.00,
+                    "duration_minutes": 15
+                },
+                {
+                    "name": "Bikini Line",
+                    "description": "Outside panty line only. No butt strip or inner thigh",
+                    "price": 30.00,
+                    "duration_minutes": 15
+                },
+                {
+                    "name": "Brazilian (4 Weeks)",
+                    "description": "Includes butt strip",
+                    "price": 67.00,
+                    "duration_minutes": 25
+                },
+                {
+                    "name": "Brazilian (7+ Weeks)",
+                    "description": "For clients returning after 7+ weeks or starting fresh after shaving",
+                    "price": 72.00,
+                    "duration_minutes": 20
+                },
+                {
+                    "name": "First Timer Brazilian",
+                    "description": "Gentle experience designed for first-time waxing clients",
+                    "price": 72.00,
+                    "duration_minutes": 20
+                },
+                {
+                    "name": "Full Body Wax",
+                    "description": "Head-to-toe waxing including face, arms, chest, legs, Brazilian, underarms, fingers and toes",
+                    "price": 400.00,
+                    "duration_minutes": 210
+                }
+            ]
+        },
+        {
+            "category": "Facial Services",
+            "items": [
+                {
+                    "name": "Signature Facial",
+                    "price": 140.00,
+                    "duration_minutes": 60
+                },
+                {
+                    "name": "Hydrating Facial",
+                    "price": 130.00,
+                    "duration_minutes": 60
+                },
+                {
+                    "name": "Chemical Peel",
+                    "price": 150.00,
+                    "duration_minutes": 45,
+                    "note": "Consultation required before booking"
+                },
+                {
+                    "name": "Chemical Peel Consultation",
+                    "price": 10.00,
+                    "duration_minutes": 30
+                },
+                {
+                    "name": "Back Facial",
+                    "price": 100.00,
+                    "duration_minutes": 40
+                },
+                {
+                    "name": "Teen Facial",
+                    "price": 100.00,
+                    "duration_minutes": 30
+                },
+                {
+                    "name": "Microdermabrasion Facial",
+                    "price": 150.00,
+                    "duration_minutes": 80
+                },
+                {
+                    "name": "Acne Facial",
+                    "price": 135.00,
+                    "duration_minutes": 65
+                },
+                {
+                    "name": "Pure Relaxation Facial",
+                    "price": 115.00,
+                    "duration_minutes": 60
+                },
+                {
+                    "name": "First Time Client Facial",
+                    "price": 130.00,
+                    "duration_minutes": 75
+                },
+                {
+                    "name": "Ingrown Hair Removal Facial",
+                    "price": 120.00,
+                    "duration_minutes": 75
+                },
+                {
+                    "name": "Mother’s Day Facial",
+                    "price": 100.00,
+                    "duration_minutes": 60
+                }
+            ]
+        },
+        {
+            "category": "Add Ons",
+            "items": [
+                {
+                    "name": "Vajacial",
+                    "price": 50.00,
+                    "duration_minutes": 35
+                },
+                {
+                    "name": "Dermaplane Add-On",
+                    "price": 40.00,
+                    "duration_minutes": 30,
+                    "restriction": "Facial service required"
+                },
+                {
+                    "name": "Scalp Massage Add-On",
+                    "price": 20.00,
+                    "duration_minutes": 15,
+                    "restriction": "Facial service required"
+                },
+                {
+                    "name": "Extractions",
+                    "price": 15.00,
+                    "duration_minutes": 5
+                },
+                {
+                    "name": "Brow Wax Add-On",
+                    "price": 20.00,
+                    "duration_minutes": 15,
+                    "restriction": "Add-on only"
+                }
+            ]
+        },
+        {
+            "category": "Skin Brightening",
+            "items": [
+                {
+                    "name": "Skin Bryght Brazilian (No Butt)",
+                    "price": 400.00,
+                    "duration_minutes": 20,
+                    "sessions": "4-6"
+                },
+                {
+                    "name": "Skin Bryght Brazilian (With Butt)",
+                    "price": 500.00,
+                    "duration_minutes": 30,
+                    "sessions": "4-6"
+                },
+                {
+                    "name": "Skin Bryght Underarms",
+                    "price": 250.00,
+                    "duration_minutes": 30,
+                    "sessions": "4-6"
+                },
+                {
+                    "name": "Skin Bryght Chin/Neck",
+                    "price": 250.00,
+                    "duration_minutes": 25,
+                    "sessions": "4-6"
+                }
+            ]
+        },
+        {
+            "category": "Mentorship",
+            "items": [
+                {
+                    "name": "1-on-1 Mentorship (Virtual)",
+                    "price": 40.00,
+                    "duration_minutes": 30
+                }
+            ]
+        },
+        {
+            "category": "Eyebrow Services",
+            "items": [
+                {
+                    "name": "Eyebrow Tint",
+                    "price": 60.00,
+                    "duration_minutes": 25
+                },
+                {
+                    "name": "Eyebrow Lamination",
+                    "price": 90.00,
+                    "duration_minutes": 45
+                },
+                {
+                    "name": "Eyebrow Lamination + Tint",
+                    "price": 125.00,
+                    "duration_minutes": 60
+                }
+            ]
+        }
+    ]
+}
